@@ -1,1 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><path fill="#a9bacd" d="M125 50c-4-32-24-50-62-50C29 0 3 24 3 64c0 39 24 64 64 64 32 0 55-19 58-50H87c-2 11-8 20-20 20-21 0-24-16-24-33 0-23 8-35 22-35 13 0 20 7 22 20z" /></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="54 54 752 752">
+  <title>C</title>
+  <defs>
+    <clipPath id="hexagon">
+      <path d="M410 59 Q430 48 450 59 L750 226 Q770 237 770 259 V601 Q770 623 750 634 L450 801 Q430 812 410 801 L110 634 Q90 623 90 601 V259 Q90 237 110 226 Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#hexagon)">
+    <path fill="#5c6bc0" d="M89 53H771V807H89Z"/>
+    <path fill="#283593" d="M89 620 423 430 771 610V807H89Z"/>
+    <path fill="#3949ab" d="M423 430 771 230V621Z"/>
+    <path fill="#fff" d="M646 303 A251 251 0 1 0 648 554 L538 493 A125.5 125.5 0 1 1 537 364Z"/>
+  </g>
+</svg>
