@@ -1,0 +1,7 @@
+.tools/
+.venv/
+__pycache__/
+*.pyc
+frames/
+preview*.png
+test*.gif
